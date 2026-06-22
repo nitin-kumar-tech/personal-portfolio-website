@@ -511,7 +511,7 @@ h3.my-profession {
 
 .about .about-content .timeline .timeline-date {
     font-weight: 400;
-    font-size: 140px;
+    font-size: 18px;
     margin-bottom: 12px;
     color: var(--text-black-700);
 }
